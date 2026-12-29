@@ -93,7 +93,7 @@ Because the supplied Penn-Fudan masks omit several occluded, truncated, and dist
 
 ## Schema & QA findings (documented openly)
 
-1. **`FudanPed00003.png` (`P#5`/`P#6`) — resolved in v2:** The v1 overlapping boxes (`IoU = 0.5639`) were separated cleanly in CVAT (`IoU = 0.3091`). Minor polish remaining if desired: `P#6`'s bottom edge (`y = 395.9`) stops slightly above the middle man's flat black shoe sole (`y ≈ 405`).
+1. **`FudanPed00003.png` (`P#5`/`P#6`) — resolved in v2:** The v1 overlapping boxes (`IoU = 0.5639`) were separated cleanly in CVAT (`IoU = 0.3091`). One minor residual remains: `P#6`'s bottom edge (`y = 395.9`) stops slightly above the middle man's flat black shoe sole (`y ≈ 405`).
 2. **`FudanPed00007.png` (`P#21` / `R3`) — accessory-rule inconsistency in reference masks:** Including the distant woman's white handbag followed [Guidelines v1.1](../guidelines/annotation_guidelines.md) Section 3 (matching Penn-Fudan's own foreground masks) while lowering IoU against `R3`'s unbagged reference mask (`0.6914` TXT / `0.7229` Mask).
 3. **`FudanPed00009.png` — cyclist vs. pedestrian ambiguity & missing escalation path:** Background figures appear behind the bicycle rack (a cyclist on the far right, people interacting with parked bikes, and a small group near the doorway). Lacking explicit rules or a lead to escalate to during annotation, the annotator excluded cyclists and people appearing to use bicycles; [Guidelines v1.1](../guidelines/annotation_guidelines.md) now defines cyclists vs. parked-bike pedestrians, a `40 px` minimum-height threshold, and the `uncertain_escalate` protocol.
 4. **Minor attribute note:** `FudanPed00005.png` `P#13` (left-edge truncated man) is flagged `occluded = false` in v2 (previously `true` in v1); acceptable if treating `occluded` separately from image-edge truncation, though worth harmonizing across all edge-truncated boxes in future batches.
@@ -108,8 +108,3 @@ Because the supplied Penn-Fudan masks omit several occluded, truncated, and dist
 - Reproducible evaluation script: [`../evaluation/evaluate_pilot.ps1`](../evaluation/evaluate_pilot.ps1)
 - Guidelines: [`../guidelines/annotation_guidelines.md`](../guidelines/annotation_guidelines.md) (v1.1)
 - Source pilot subset: [`../datasets/PennFudanPed/pilot_10/`](../datasets/PennFudanPed/pilot_10/README.md)
-
-## Next steps
-
-1. Start **Project 02** (polygon segmentation) using the adjudicated pedestrian set and v1.1 accessory rules.
-2. Add **Project 03** (video annotation & multi-frame tracking) once the active task is complete.
