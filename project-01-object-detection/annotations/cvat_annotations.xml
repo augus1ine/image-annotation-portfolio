@@ -10,7 +10,7 @@
       <overlap>0</overlap>
       <bugtracker></bugtracker>
       <created>2026-12-08 16:11:07.708351+00:00</created>
-      <updated>2026-12-27 12:18:30.927565+00:00</updated>
+      <updated>2026-12-29 12:44:47.008244+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>9</stop_frame>
@@ -38,7 +38,7 @@
         </label>
       </labels>
     </task>
-    <dumped>2026-12-27 12:22:20.463188+00:00</dumped>
+    <dumped>2026-12-29 12:45:04.112823+00:00</dumped>
   </meta>
   <image id="0" name="FudanPed00001.png" width="559" height="536">
     <box label="pedestrian" source="manual" occluded="0" xtl="158.32" ytl="181.35" xbr="302.29" ybr="431.27" z_order="0">
@@ -47,57 +47,57 @@
     </box>
   </image>
   <image id="1" name="FudanPed00002.png" width="455" height="414">
-    <box label="pedestrian" source="manual" occluded="1" xtl="128.12" ytl="99.86" xbr="224.33" ybr="370.93" z_order="0">
-    </box>
     <box label="pedestrian" source="manual" occluded="0" xtl="64.74" ytl="91.46" xbr="190.73" ybr="380.10" z_order="0">
+    </box>
+    <box label="pedestrian" source="manual" occluded="1" xtl="128.12" ytl="99.86" xbr="224.33" ybr="370.93" z_order="0">
     </box>
   </image>
   <image id="2" name="FudanPed00003.png" width="479" height="445">
-    <box label="pedestrian" source="manual" occluded="1" xtl="305.04" ytl="145.32" xbr="414.61" ybr="395.65" z_order="0">
+    <box label="pedestrian" source="manual" occluded="1" xtl="352.39" ytl="143.68" xbr="462.27" ybr="407.93" z_order="0">
     </box>
-    <box label="pedestrian" source="manual" occluded="1" xtl="291.91" ytl="123.57" xbr="463.44" ybr="407.14" z_order="0">
+    <box label="pedestrian" source="manual" occluded="1" xtl="291.41" ytl="125.00" xbr="409.53" ybr="395.85" z_order="0">
     </box>
     <box label="pedestrian" source="manual" occluded="0" xtl="288.62" ytl="131.37" xbr="446.62" ybr="421.09" z_order="0">
     </box>
   </image>
   <image id="3" name="FudanPed00004.png" width="396" height="397">
-    <box label="pedestrian" source="manual" occluded="1" xtl="202.01" ytl="81.49" xbr="329.93" ybr="314.90" z_order="0">
+    <box label="pedestrian" source="manual" occluded="1" xtl="202.01" ytl="71.80" xbr="329.93" ybr="314.90" z_order="0">
     </box>
     <box label="pedestrian" source="manual" occluded="0" xtl="166.00" ytl="58.19" xbr="324.00" ybr="339.00" z_order="0">
     </box>
     <box label="pedestrian" source="manual" occluded="1" xtl="7.86" ytl="59.58" xbr="49.33" ybr="180.11" z_order="0">
     </box>
-    <box label="pedestrian" source="manual" occluded="0" xtl="0.00" ytl="64.49" xbr="33.19" ybr="185.42" z_order="0">
+    <box label="pedestrian" source="manual" occluded="0" xtl="0.00" ytl="64.49" xbr="33.80" ybr="185.80" z_order="0">
     </box>
   </image>
   <image id="4" name="FudanPed00005.png" width="335" height="344">
-    <box label="pedestrian" source="manual" occluded="1" xtl="0.00" ytl="64.53" xbr="17.36" ybr="161.00" z_order="0">
-    </box>
-    <box label="pedestrian" source="manual" occluded="1" xtl="0.00" ytl="50.81" xbr="36.84" ybr="158.33" z_order="0">
-    </box>
     <box label="pedestrian" source="manual" occluded="0" xtl="185.67" ytl="53.17" xbr="321.15" ybr="337.71" z_order="0">
+    </box>
+    <box label="pedestrian" source="manual" occluded="0" xtl="0.00" ytl="63.30" xbr="17.36" ybr="161.00" z_order="0">
+    </box>
+    <box label="pedestrian" source="manual" occluded="1" xtl="0.00" ytl="51.80" xbr="37.20" ybr="158.00" z_order="0">
     </box>
   </image>
   <image id="5" name="FudanPed00006.png" width="385" height="426">
+    <box label="pedestrian" source="manual" occluded="0" xtl="0.00" ytl="107.91" xbr="85.08" ybr="384.55" z_order="0">
+    </box>
     <box label="pedestrian" source="manual" occluded="1" xtl="250.23" ytl="84.77" xbr="352.78" ybr="369.82" z_order="0">
     </box>
     <box label="pedestrian" source="manual" occluded="0" xtl="206.57" ytl="106.86" xbr="347.52" ybr="384.55" z_order="0">
     </box>
     <box label="pedestrian" source="manual" occluded="1" xtl="26.18" ytl="89.50" xbr="104.02" ybr="367.19" z_order="0">
     </box>
-    <box label="pedestrian" source="manual" occluded="0" xtl="0.00" ytl="107.91" xbr="85.08" ybr="384.55" z_order="0">
-    </box>
   </image>
   <image id="6" name="FudanPed00007.png" width="539" height="381">
+    <box label="pedestrian" source="manual" occluded="0" xtl="376.22" ytl="73.68" xbr="531.88" ybr="378.46" z_order="0">
+    </box>
+    <box label="pedestrian" source="manual" occluded="1" xtl="430.10" ytl="69.33" xbr="535.90" ybr="357.23" z_order="0">
+    </box>
+    <box label="pedestrian" source="manual" occluded="0" xtl="305.60" ytl="105.93" xbr="347.83" ybr="191.67" z_order="0">
+    </box>
     <box label="pedestrian" source="manual" occluded="1" xtl="340.90" ytl="107.28" xbr="363.25" ybr="171.33" z_order="0">
     </box>
-    <box label="pedestrian" source="manual" occluded="0" xtl="315.97" ytl="105.93" xbr="347.83" ybr="191.67" z_order="0">
-    </box>
     <box label="pedestrian" source="manual" occluded="0" xtl="109.55" ytl="68.24" xbr="217.31" ybr="346.35" z_order="0">
-    </box>
-    <box label="pedestrian" source="manual" occluded="1" xtl="430.10" ytl="69.33" xbr="536.77" ybr="357.23" z_order="0">
-    </box>
-    <box label="pedestrian" source="manual" occluded="0" xtl="376.22" ytl="73.68" xbr="531.88" ybr="378.46" z_order="0">
     </box>
   </image>
   <image id="7" name="FudanPed00008.png" width="388" height="454">
